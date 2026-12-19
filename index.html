@@ -3,28 +3,83 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Palm Corner Cafe (test website)</title>
-<style>
-  body { margin: 0; font: 17px/1.6 system-ui, sans-serif; color: #23302b; background: #fff; }
-  main { max-width: 620px; margin: 0 auto; padding: 48px 22px; }
-  h1 { font-size: 34px; line-height: 1.2; margin: 0 0 12px; }
-  h2 { margin: 40px 0 8px; }
-  ul { list-style: none; padding: 0; margin: 0; }
-  li { display: flex; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid #dfe6e2; }
-  footer { margin-top: 48px; color: #66756e; font-size: 14px; }
-</style>
+<title>Palm Corner, a garden restaurant (test website)</title>
+<meta name="description" content="A made-up restaurant, used to test Splanora.">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main>
-  <h1 data-splanora="headline">Welcome to Palm Corner Cafe</h1>
-  <p class="hours">Open daily <span data-splanora="hours">8am - 10pm</span></p>
-  <h2>Menu</h2>
-  <ul>
-    <li><span>Spanish latte</span> <span class="price">AED <span data-splanora="price_spanish_latte" data-splanora-format="number">18</span></span></li>
-    <li><span>Iced americano</span> <span class="price">AED <span data-splanora="price_iced_americano" data-splanora-format="number">12</span></span></li>
-    <li><span>Date cake</span> <span class="price">AED <span data-splanora="price_date_cake" data-splanora-format="number">14.50</span></span></li>
-  </ul>
-  <footer>This is a made-up cafe, used to test Splanora.</footer>
+<header class="top">
+  <a class="name" href="#top">Palm Corner</a>
+  <nav aria-label="Main"><a href="#menu">Menu</a><a href="#drinks">Drinks</a><a href="#visit">Visit</a></nav>
+</header>
+
+<p class="banner">Free lemonade with every pizza this week</p>
+
+<main id="top">
+  <section class="hero">
+    <img class="hero-photo" src="photos/garden.jpg" alt="Garden table" width="1280" height="853">
+    <div class="hero-words">
+      <h1>Dinner in the garden, every evening</h1>
+      <p>Wood-fired pizza, grills and fresh salads, served outside under the palms.</p>
+      <a class="button" href="#menu">See the menu</a>
+    </div>
+  </section>
+
+  <section id="menu" class="wrap">
+    <h2>Menu</h2>
+    <div class="dishes">
+      <article class="dish dish-pizza">
+        <img src="photos/pizza.jpg" alt="Rocket and olive pizza" width="1280" height="853">
+        <div class="line"><h3>Rocket and olive pizza</h3><span class="price">AED 52</span></div>
+        <p>Roast peppers, black olives, fresh rocket</p>
+      </article>
+      <article class="dish dish-steak">
+        <img src="photos/steak.jpg" alt="Grilled steak for two" width="1280" height="853">
+        <div class="line"><h3>Grilled steak for two</h3><span class="price">AED 145</span></div>
+        <p>With glazed carrots and spring onion</p>
+      </article>
+      <article class="dish dish-pasta">
+        <img src="photos/pasta.jpg" alt="Mushroom tagliatelle" width="1280" height="853">
+        <div class="line"><h3>Mushroom tagliatelle</h3><span class="price">AED 58</span></div>
+        <p>Crisp sage, parmesan, brown butter</p>
+      </article>
+      <article class="dish dish-soup">
+        <img src="photos/soup.jpg" alt="Pumpkin soup" width="1280" height="853">
+        <div class="line"><h3>Pumpkin soup</h3><span class="price">AED 32</span></div>
+        <p>White cheese and toasted pumpkin seeds</p>
+      </article>
+      <article class="dish dish-salad">
+        <img src="photos/salad.jpg" alt="Garden salad" width="1280" height="853">
+        <div class="line"><h3>Garden salad</h3><span class="price">AED 38</span></div>
+        <p>Soft egg, carrot, tomato, young leaves</p>
+      </article>
+      <article class="dish dish-dessert">
+        <img src="photos/dessert.jpg" alt="Raspberry panna cotta" width="1280" height="853">
+        <div class="line"><h3>Raspberry panna cotta</h3><span class="price">AED 36</span></div>
+        <p>Fresh raspberries, almond crumb</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="drinks" class="drinks">
+    <img src="photos/drinks.jpg" alt="Cold drinks" width="1280" height="795">
+    <div>
+      <h2>Cold drinks</h2>
+      <ul>
+        <li><span>Garden lemonade</span> <span class="price">AED 22</span></li>
+        <li><span>Watermelon cooler</span> <span class="price">AED 24</span></li>
+        <li><span>Orange and mint</span> <span class="price">AED 24</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="visit" class="wrap visit">
+    <h2>Visit us</h2>
+    <p class="hours">Open daily 12pm - 11pm</p>
+    <p>Walk in any time. Tables in the garden are first come, first served.</p>
+  </section>
 </main>
+
+<footer>Palm Corner is a made-up restaurant, used to test Splanora. Photos: Unsplash photographers, through Wikimedia Commons (CC0).</footer>
 </body>
 </html>
